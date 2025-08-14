@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/99050d8f82.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="portfolio_image.png" class="logo" />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Resume</a></li>
+            <li><a href="#portfolio">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-content">
+          <div class="header-text">
+            <p>Student</p>
+            <h1>Hi,I'm <span>Subhanshi</span> <br />Agarwal</h1>
+          </div>
+          <div class="header-image">
+            <img src="image-Photoroom.png" alt="Subhanshi" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- --------------------------about---------------------- -->
+    <div>
+      <div id="about">
+        <div class="container">
+          <div class="row">
+            <div class="about-col-1">
+              <img src="1717243552461.jpg" />
+            </div>
+            <div class="about-col-2">
+              <h1 class="sub-title">About Me</h1>
+              <p>
+                Hello! I'm Subhanshi Agarwal, a final-year <b>Computer Science Engineering</b> undergraduate at 
+                <b>ABES Engineering College, Ghaziabad</b>, with roots in <b>Bareilly</b>. I have a keen interest 
+                in building robust digital solutions through <b>full-stack development, software engineering</b>.<br><br>
+                My technical journey began with <b>C and C++</b>, later expanding into <b>JavaScript</b>, and currently 
+                evolving with tools like<b> React, Node.js, and MySQL</b>. I actively sharpen my skills by solving 
+                real-world problems on platforms such as <b>LeetCode, Codeforces, and HackerRank</b>.<br><br>
+                At present,I'm developing a machine learning project titled <br><b>"Discerning Human Traits by Handwriting Recognition",</b><br>
+                which explores the intersection of behavioral science and AI.<br><br>
+                I've gained hands-on experience by participating in national-level <b>hackathons</b> hosted by Graphic Era Deemed 
+                to be University and Galgotias University, and I've completed industry-recognized certifications from <b>Cisco NetAcad, 
+                Infosys Springboard, and HackerRank</b>.<br><br>
+                I'm always open to learning, collaborating, and turning ideas into meaningful products.
+                Let's create something impactful—together.
+              </p>
+              <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">
+                  Skills
+                </p>
+                <p class="tab-links" onclick="opentab('experience')">
+                  Experience
+                </p>
+                <p class="tab-links" onclick="opentab('education')">
+                  Education
+                </p>
+              </div>
+              <div class="tab-contents active-tab" id="skills">
+                <ul>
+                  <li>
+                    <span>Web Development</span><br />HTML, CSS, JavaScript,
+                    React
+                  </li>
+                  <li><span>Coding</span><br />C/C++, Python</li>
+                  <li>
+                    <span>Problem-Solving</span><br />Codeforces, Leetcode,
+                    HackerRank
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-contents" id="experience">
+                <ul>
+                  <li><span>Current</span><br />Learning</li>
+                  <li><span>Fresher</span><br />No Experience</li>
+                  <li><span>Exploring</span><br />Different domains</li>
+                </ul>
+              </div>
+              <div class="tab-contents" id="education">
+                <ul>
+                  <li>
+                    <span>2020</span><br />X from GRM Sr. Sec. School, Bareilly
+                  </li>
+                  <li>
+                    <span>2022</span><br />XII from GRM Sr. Sec. School,
+                    Bareilly
+                  </li>
+                  <li>
+                    <span>2022-2026</span><br />B.tech from ABES Engineering
+                    College, Ghaziabad
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- -------------------------------Resume---------------------- -->
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">Resume</h1>
+         <div class="services-list">
+          <!--<div>
+            <i class="fas fa-code"></i>
+            <h2>Web Design</h2>
+            <p>
+              I can help you design new webpages and websites with my creative
+              ideas.
+            </p>
+            <a href="#">Learn More</a>
+          </div>
+          <div>
+            <i class="fas fa-crop-alt"></i>
+            <h2>Coding</h2>
+            <p>
+              I can help you to code in c and c++ and can also help you inn
+              debugging.
+            </p>
+            <a href="#">Learn More</a>
+          </div>
+          <div>
+            <i class="fab fa-app-store"></i>
+            <h2>Problem solving and machine learning</h2>
+            <p>
+              I can help you to learn basis about problem solving and machine
+              learming algorithms.
+            </p>
+            <a href="#">Learn More</a>
+          </div>
+        </div>-->
+        <div class="resume">
+          <img src="Resume.png"> 
+        </div>
+      </div>
+    </div>
+    <!-- --------------------------project---------------- -->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">Project</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="work1.png" />
+            <div class="layer">
+              <h3>Web Development</h3>
+              <p>
+                This is a personal portfolio website created using HTML and CSS.
+                It showcases my projects, skills, and contact information in a
+                clean, responsive layout. The design focuses on simplicity,
+                accessibility, and cross-device compatibility without using
+                JavaScript or external frameworks.
+              </p>
+              <a href="https://github.com/Subhanshi-Agarwal/Portfolio.git"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="work2.png" />
+            <div class="layer">
+              <h3>Coding</h3>
+              <p>
+                This is a Sudoku Solver built using C++. It uses a backtracking
+                algorithm to fill in a 9x9 Sudoku grid and find a valid
+                solution. The project highlights recursion and logical
+                problem-solving.
+              </p>
+              <a href="https://github.com/Subhanshi-Agarwal/SudukoSolver.git"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="work3.png" />
+            <div class="layer">
+              <h3>Problem Solving</h3>
+              <p>
+                This Payroll Management System in C++ allows users to add
+                employee records, save data, display all records, search
+                specific employees, and exit the program. It showcases file
+                handling, user interaction through menus, and basic CRUD
+                operations using object-oriented programming.
+              </p>
+              <a
+                href="https://github.com/Subhanshi-Agarwal/PayrollManagementSystem.git"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+      </div>
+    </div>
+    <!-- -----------------------------contact----------------- -->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fas fa-paper-plane"></i>subhanshi17ag@gmail.com</p>
+            <p><i class="fas fa-phone-square-alt"></i>8755122706</p>
+            <div class="social-icons">
+              <a href="https://web.telegram.org/k/#5810807330"
+                ><i class="fa-brands fa-telegram"></i
+              ></a>
+              <a href="8755122706"
+                ><i class="fa-brands fa-square-whatsapp"></i
+              ></a>
+              <a href="https://github.com/Subhanshi-Agarwal"
+                ><i class="fa-brands fa-square-github"></i
+              ></a>
+              <a href="https://www.linkedin.com/in/subhanshi-agarwal-3aab592a3/"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+            </div>
+            <a
+              href="https://drive.google.com/file/d/1rHlB81mUyEHSSmfAS4skCwetR9LRyUba/view?usp=sharing"
+              class="btn btn2"
+              >Download CV</a
+            >
+          </div>
+          <div class="contact-right">
+            <form>
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p><i class="fa-regular fa-copyright"></i>Copyright Subhanshi.</p>
+      </div>
+    </div>
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+      function openmenu() {
+        sidemenu.style.right = "0";
+      }
+      function closemenu() {
+        sidemenu.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
